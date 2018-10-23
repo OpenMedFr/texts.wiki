@@ -16,8 +16,8 @@ Las convenciones editoriales utilizadas en los textos digitales que constituyen 
 
 + Dejar **corchetes** [ ]
 
-– Es posible dejar espacio antes de punto y coma ( ;) y dos puntos ( :) si así está en la fuente.
++ Es posible dejar espacio antes de punto y coma ( ;) y dos puntos ( :) si así está en la fuente.
 
-– Si en la fuente se deja **espacio en blanco entre versos** para indicar secciones, incluir en este lugar una línea ocupada enteramente con los signos # |
++ Si en la fuente se deja **espacio en blanco entre versos** para indicar secciones, incluir en este lugar una línea ocupada enteramente con los signos # |
 
-– En algunos casos, por necesidades de la tipografía, los editores codifican la letra a mayúscula (A) con acento grave como una A precedida por un apóstrofe. En estos casos se debe utilizar la grafía **À**.
++ En algunos casos, por necesidades de la tipografía, los editores codifican la letra a mayúscula (A) con acento grave como una A precedida por un apóstrofe. En estos casos se debe utilizar la grafía **À**.
