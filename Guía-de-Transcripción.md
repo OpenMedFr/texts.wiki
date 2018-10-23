@@ -8,11 +8,11 @@ Las convenciones editoriales utilizadas en los textos digitales que constituyen 
     * Número de página: **PageV01P001** (V indica el volúmen, P la página)
     * Folio: **folio1ra** (_r_ indica recto, _v_ indiva vuelto; _a_, _b_, _c_ indican las columnas. De haber una sola columna es suficiente con indicar solo recto o verso )
 
-+ Para transcribir el **discurso directo** usar comillas dobles (" U+0022) al comienzo y al final, sacar los guiones y otros signos utilizados en el impreso. 
++ Para transcribir el **discurso directo** usar comillas dobles " (Unicode 0022) al comienzo y al final, sacar los guiones y otros signos utilizados en el impreso. 
 
-+ Para el **apóstrofe** utilizar este signo ' U+0027
++ Para el **apóstrofe** utilizar este signo ' (Unicode 0027)
 
-+  Usar **signo menos** - (U+2212) para cualquier raya horizontal (incluidos guiones).
++  Usar **signo menos** - (Unicode 2212) para cualquier raya horizontal (incluidos guiones).
 
 + Dejar **corchetes** [ ]
 
